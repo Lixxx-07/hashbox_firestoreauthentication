@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Mascot Gradient Colors -->
+    <color name="mascot_blue_light">#82ACFF</color>
+    <color name="mascot_blue">#3B77FF</color>
+    <color name="mascot_blue_dark">#1848D0</color>
+    <color name="mascot_periwinkle">#C8DBFD</color>
+    <color name="mascot_blush_pink">#F6CDD2</color>
+
+    <!-- Pastel Card Backgrounds -->
+    <color name="pastel_blue_bg">#EBF5FF</color>
+    <color name="pastel_pink_bg">#FFF0F5</color>
+    <color name="pastel_purple_bg">#F0EFFF</color>
+    <color name="pastel_yellow_bg">#FFFBF0</color>
+
+    <!-- Cute Text & Accent Colors -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_accent_blue">#2563EB</color>
+    <color name="text_accent_pink">#E11D48</color>
+    <color name="text_accent_purple">#7C3AED</color>
+    <color name="text_accent_amber">#D97706</color>
+</resources>

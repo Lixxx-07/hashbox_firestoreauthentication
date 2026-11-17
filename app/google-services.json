@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610734710762",
+    "project_id": "hashbox-544db",
+    "storage_bucket": "hashbox-544db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610734710762:android:3666f9070271bb71f05c93",
+        "android_client_info": {
+          "package_name": "com.example.hashbox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4SSKObrmSBAoMjjYIOoFUaMYVWT4Cofo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
